@@ -1,3 +1,337 @@
+# ACR migration 2026-12-20: explicit permanent redirects; keep assets and form POSTs.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^(?:index\.(?:html?|php))?$ https://www.takeldienstacr.be/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^advies(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/faq/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^auto-laten-slepen-naar-garage(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/auto-laten-slepen-naar-garage/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^auto-sleepdienst(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/auto-sleepdienst/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^auto-start-niet(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/auto-start-niet/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^auto-transport-service(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/autotransport-voertuigtransport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^auto-uit-gracht-laten-takelen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/auto-vastgereden-modder-of-beek/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^auto-vast-in-modder(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/auto-vastgereden-modder-of-beek/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^automaat-laten-takelen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/automaat-laten-takelen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^autopanne(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/pechverhelping/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^autopech-buitenland(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/autopech-buitenland/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^autopech(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/pechverhelping/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^autosleutel-in-de-auto-laten-liggen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/autosleutel-in-de-auto-laten-liggen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^autotransport-na-veiling(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^belga-veilingen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^bestelwagen-laten-takelen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/bestelwagen-laten-takelen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^bezorgdienst-voor-openbare-verkopen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^bezorgdienst-voor-troostwijk(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^bezorgdienst-voor-vavato(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^blog(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/faq/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^camper-laten-takelen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/mobilhome-caravan-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^caravan-laten-vervoeren(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/mobilhome-caravan-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^contact(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/contact/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^depannage-in-de-buurt(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-in-de-buurt/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^diensten(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/diensten/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^elektrische-auto-laten-takelen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/elektrische-auto-laten-takelen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^fotos(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/over-ons/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^geveilde-autos-laten-vervoeren(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/geveilde-autos-laten-vervoeren/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^grote-goederen-veiling-laten-vervoeren(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^links(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/links2/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^motor-laten-ophalen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/motortransport-nationaal-en-internationaal/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^offerte(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/contact/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^ophaalservice-voor-openbare-verkopen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^ophaalservice-voor-troostwijk(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^ophaalservice-voor-vavato(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^over-ons(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/over-ons/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^pechverhelping-zonder-abonnement(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/pechverhelping-zonder-abonnement/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^pechverhelping(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/pechverhelping/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^privacy(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/privacy/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-aalst(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-aalst/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-aalter(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-aalter/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-assenede(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-assenede/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-berlare(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-berlare/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-beveren-kruibeke-zwijndrecht(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-beveren-kruibeke-zwijndrecht/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-brakel(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-brakel/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-buggenhout(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-buggenhout/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-deinze(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-deinze/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-denderleeuw(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-denderleeuw/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-dendermonde(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-dendermonde/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-destelbergen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-destelbergen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-eeklo(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-eeklo/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-erpe-mere(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-erpe-mere/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-evergem(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-evergem/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-gavere(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-gavere/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-gent(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-gent/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-geraardsbergen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-geraardsbergen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-haaltert(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-haaltert/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-hamme(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-hamme/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-herzele(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-herzele/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-horebeke(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-horebeke/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-in-de-buurt(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-in-de-buurt/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-kaprijke(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-kaprijke/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-kluisbergen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-kluisbergen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-kruisem(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-kruisem/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-laarne(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-laarne/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-lebbeke(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-lebbeke/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-lede(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-lede/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-lierde(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-lierde/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-lievegem(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-lievegem/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-lochristi(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-lochristi/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-lokeren(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-lokeren/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-maarkedal(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-maarkedal/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-maldegem(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-maldegem/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-melle(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-merelbeke/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-merelbeke-melle(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-merelbeke/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-merelbeke(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-merelbeke/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-nazareth-de-pinte(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-nazareth/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-ninove(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-ninove/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-oost-vlaanderen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-oost-vlaanderen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-oosterzele(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-oosterzele/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-oudenaarde(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-oudenaarde/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-ronse(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-ronse/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-sint-gillis-waas(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-sint-gillis-waas/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-sint-laureins(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-sint-laureins/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-sint-lievens-houtem(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-sint-lievens-houtem/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-sint-martens-latem(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-sint-martens-latem/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-sint-niklaas(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-sint-niklaas/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-stekene(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-stekene/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-temse(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-temse/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-waasmunster(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-waasmunster/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-west-vlaanderen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-oost-vlaanderen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-wetteren(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-wetteren/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-wichelen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-wichelen/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-wortegem-petegem(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-wortegem-petegem/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-zele(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-zele/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-zelzate(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-zelzate/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-zottegem(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-zottegem/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-zulte(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-zulte/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^takeldienst-zwalm(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-zwalm/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^tractor-vervoer(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/machine-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^transport-graafmachines(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/machine-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^transport-landbouwmachines(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/machine-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^transport-tractor(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/machine-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^troostwijk-veilingen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^vavato-veilingen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^veiling-vervoer(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^veilingen(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^veilingtransport(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/veiling-transport/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^wat-kost-een-takeldienst(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/wat-kost-een-takeldienst/ [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^(www\.)?depannageoostvlaanderen\.be$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteRule ^werkgebied(?:/index\.(?:html?|php)|/)?$ https://www.takeldienstacr.be/takeldienst-oost-vlaanderen/ [R=301,L,NE]
+</IfModule>
 DirectoryIndex index.php index.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
